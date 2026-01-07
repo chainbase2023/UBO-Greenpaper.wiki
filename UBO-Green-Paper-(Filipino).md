@@ -1,0 +1,1 @@
+Gawing nakikita ang lahat, at gawing walang hanggan ang halaga

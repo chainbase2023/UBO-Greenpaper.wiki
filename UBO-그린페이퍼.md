@@ -91,28 +91,17 @@ ENI는 UBO를 지원하는 블록체인 기반 인프라로,
 그리고 크로스체인 기능을 제공한다.
 
 ## **2.6 글로벌 씽크탱크 및 팀 구성**
-    
-     UBO의 핵심 팀은 AI, 리스크 관리, 금융, 컴플라이언스, 블록체인 분야의 글로벌 전문가들로 이루어져 있다:
-    
-    - **Ethan Walker** – Founder & CEO
-        
-        前 Google Web3 고문, AI 및 데이터 거버넌스 전문가, 10년 이상 금융 리스크 및 온체인 데이터 경험 보유.
-        
-    - **Sophia Lim** – Co-founder & COO
-        
-        前 Temasek FinTech 투자 이사, 글로벌 RWA 및 데이터 자산 투자 전략 총괄.
-        
-    - **Marcus Nguyen** – CTO
-        
-        前 AWS 수석 아키텍트, 블록체인 분산원장 개발 및 고가용성 클라우드 시스템 구축 리드.
-        
-    - **Laura Bennett** – Chief Compliance Officer
-        
-        前 UBS 프로세스 혁신 담당 이사, 국제 규제 준수, AML, 글로벌 금융 감독 전문.
-        
-    - **David Romano** – Global Partnerships 총괄
-        
-        前 Chainlink Labs BD 이사, 유럽·미국·중동 지역 전략 파트너십 담당.
+UBO의 핵심 팀은 AI, 리스크 관리, 금융, 컴플라이언스, 블록체인 분야의 글로벌 전문가들로 이루어져 있다:  
+- **Ethan Walker** – Founder & CEO
+前 Google Web3 고문, AI 및 데이터 거버넌스 전문가, 10년 이상 금융 리스크 및 온체인 데이터 경험 보유.
+- **Sophia Lim** – Co-founder & COO
+前 Temasek FinTech 투자 이사, 글로벌 RWA 및 데이터 자산 투자 전략 총괄.
+- **Marcus Nguyen** – CTO
+前 AWS 수석 아키텍트, 블록체인 분산원장 개발 및 고가용성 클라우드 시스템 구축 리드.
+- **Laura Bennett** – Chief Compliance Officer
+前 UBS 프로세스 혁신 담당 이사, 국제 규제 준수, AML, 글로벌 금융 감독 전문.
+- **David Romano** – Global Partnerships 총괄
+前 Chainlink Labs BD 이사, 유럽·미국·중동 지역 전략 파트너십 담당.
         
 ## **3. 산업의 문제점과 시장 기회**
 ## **3.1 전통 금융의 세 가지 구조적 문제**
